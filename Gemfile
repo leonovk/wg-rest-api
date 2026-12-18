@@ -35,7 +35,7 @@ group :test do
   gem 'rspec', '~> 3.13'
   gem 'simplecov', require: false
   gem 'timecop', '~> 0.9.11'
-  gem 'webmock', '~> 3.26'
+  gem 'webmock', '~> 3.42'
 end
 
 # NOTE: An extremely platform-dependent gem that is needed only for development.
