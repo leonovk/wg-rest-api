@@ -34,7 +34,7 @@ group :test do
   gem 'rack-test', '~> 2.3'
   gem 'rspec', '~> 3.13'
   gem 'simplecov', require: false
-  gem 'timecop', '~> 0.9.11'
+  gem 'timecop', '~> 0.9.12'
   gem 'webmock', '~> 3.42'
 end
 
